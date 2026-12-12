@@ -1,53 +1,32 @@
-# Start Here — Free Resources from Ray
+# Start Here
 
-Everything below is **completely free**. No account required beyond GitHub. No credit card. No upsell walls.
-
-These are the same tools, patterns, and systems I use when working with clients on AI automation, agents, and digital products.
-
----
-
-## 1. Free Daily AI Newsletter
-
-**[NEWS](https://github.com/ram133/NEWS)** — High-signal AI updates every day at 6 AM ChST.
-
-- Forever free
-- No spam
-- Supported only by relevant product ads
-
-**Easiest way to follow:** [Watch the repo](https://github.com/ram133/NEWS/subscription)  
-Or visit the [live site](https://ram133.github.io/NEWS/)
+**Free resources, AI newsletter, tools, and starting points from Ray.**  
+Zero-cost entry into the entire ecosystem.
 
 ---
 
-## 2. Free Tools & Starters
+## Free entry points
 
-| Resource | What you get | Link |
-|----------|--------------|------|
-| **Product Kit** | Monetization-ready repo template + automation | [product-kit](https://github.com/ram133/product-kit) |
-| **Automation Patterns** | Copy-paste GitHub Actions (daily jobs, stale issues, welcomes, etc.) | [automation](https://github.com/ram133/automation) |
-| **Prompt Pack** | High-signal free prompts | [prompt-pack](https://github.com/ram133/prompt-pack) |
-| **GROK** | Personal AI Agent Toolkit (open source) | [GROK](https://github.com/ram133/GROK) |
-| **Digital Factory** | System for shipping digital products | [digital_factory](https://github.com/ram133/digital_factory) |
+- **[Digital Factory](https://github.com/ram133/digital_factory)** — Master hub, product catalog, and monetization system
+- **[NEWS](https://github.com/ram133/NEWS)** — Free daily AI newsletter (auto 6 AM ChST)
+- **[automation](https://github.com/ram133/automation)** — Reusable free GitHub Actions & patterns
+- **[product-kit](https://github.com/ram133/product-kit)** — Starter kit for monetization-ready digital products
+- **[GROK / Agent tools](https://github.com/ram133)** — Personal AI agent systems (see profile)
 
 ---
 
-## 3. Ready for Live Help?
+## When you’re ready to go further
 
-When you want these systems built or customized with you in real time:
+| Path | Link |
+|------|------|
+| **Hire me live ($1/min)** | [services](https://github.com/ram133/services) |
+| **Sponsor the work** | [github.com/sponsors/ram133](https://github.com/sponsors/ram133) |
+| **Full product catalog** | [github.com/ram133](https://github.com/ram133) |
+| **Website** | [ray.services](https://www.ray.services) |
 
-→ **[services](https://github.com/ram133/services)**  
-$1 per minute · Pay only for time used · Free tools stay free
-
----
-
-## Contact (also free)
-
-| Method | Details |
-|--------|---------|
-| **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
-| **Email** | 3659745@gmail.com · crh2123@icloud.com |
-| **Website** | [ray.services](https://ray.services) |
+Contact: Signal +1 (671) 685-9138 · crh2123@icloud.com
 
 ---
 
-**Star the repos you find useful.** Everything here runs on free GitHub infrastructure only.
+**Everything free until you decide you want it built or customized with you.**  
+Built in public with Grok.
