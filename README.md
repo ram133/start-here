@@ -1,17 +1,38 @@
 # Start Here
 
-**Free resources, AI newsletter, tools, and starting points from Ray.**  
-Zero-cost entry into the entire ecosystem.
+**Free resources, AI newsletter, tools, and starting points.**  
+Zero-cost entry into the entire Digital Factory ecosystem. 100% free infrastructure.
 
 ---
 
-## Free entry points
+## Free entry points (start with these)
 
-- **[Digital Factory](https://github.com/ram133/digital_factory)** — Master hub, product catalog, and monetization system
-- **[NEWS](https://github.com/ram133/NEWS)** — Free daily AI newsletter (auto 6 AM ChST)
-- **[automation](https://github.com/ram133/automation)** — Reusable free GitHub Actions & patterns
-- **[product-kit](https://github.com/ram133/product-kit)** — Starter kit for monetization-ready digital products
-- **[GROK / Agent tools](https://github.com/ram133)** — Personal AI agent systems (see profile)
+| Resource | What you get | Link |
+|----------|--------------|------|
+| **Digital Factory** | Master hub + free-to-paid engine + growth playbook | [digital_factory](https://github.com/ram133/digital_factory) |
+| **NEWS** | Free daily AI newsletter (auto 6 AM ChST) | [NEWS](https://github.com/ram133/NEWS) · [Live](https://ram133.github.io/NEWS/) |
+| **Affiliates27bot** | Open-source Telegram affiliate/referral bot | [Affiliates27bot](https://github.com/ram133/Affiliates27bot) · [Bot](https://t.me/Affiliates27bot) |
+| **Flex AI** | Personal AI leverage system | [flex-ai](https://github.com/ram133/flex-ai) |
+| **GROK** | Personal AI Agent Toolkit | [GROK](https://github.com/ram133/GROK) |
+| **Cross-Post Automation** | Post once, publish everywhere (free) | [cross-post-automation](https://github.com/ram133/cross-post-automation) |
+| **Product Kit** | Starter kit for monetization-ready digital products | [product-kit](https://github.com/ram133/product-kit) |
+| **Micro SaaS Kit** | Launch a paid product in days | [micro-saas-kit](https://github.com/ram133/micro-saas-kit) |
+| **Automation** | Reusable free GitHub Actions & patterns | [automation](https://github.com/ram133/automation) |
+| **Growth Playbook** | Free-only popularity + monetization system | [GROWTH_PLAYBOOK.md](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md) |
+
+**Star the ones that help you. Watch NEWS for free daily issues.**
+
+---
+
+## Free growth & monetization paths
+
+1. **Affiliates27bot** — Get your personal referral link and earn from sharing free tools and deals.
+2. **NEWS** — Watch the repo for free high-signal AI updates every day.
+3. **Kits & templates** — Build digital products with free starters, then monetize however you choose.
+4. **GitHub Sponsors** — Support the free work: [sponsors/ram133](https://github.com/sponsors/ram133)
+5. **Live sessions** — When you want hands-on help: [services](https://github.com/ram133/services) ($1/min)
+
+Everything runs on free GitHub, GitHub Pages, and free Actions. No paid services required.
 
 ---
 
@@ -23,10 +44,13 @@ Zero-cost entry into the entire ecosystem.
 | **Sponsor the work** | [github.com/sponsors/ram133](https://github.com/sponsors/ram133) |
 | **Full product catalog** | [github.com/ram133](https://github.com/ram133) |
 | **Website** | [ray.services](https://www.ray.services) |
+| **Growth Playbook** | [digital_factory/GROWTH_PLAYBOOK.md](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md) |
 
 Contact: Signal +1 (671) 685-9138 · crh2123@icloud.com
 
 ---
 
 **Everything free until you decide you want it built or customized with you.**  
-Built in public with Grok.
+Built in public with Grok. Free infrastructure only.
+
+Star · Watch · Share · Ship.
