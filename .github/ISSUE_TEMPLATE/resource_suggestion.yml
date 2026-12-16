@@ -1,0 +1,30 @@
+name: Free Resource Suggestion
+description: Suggest a free tool, kit, or starting point for the Start Here hub
+title: "[Resource] "
+labels: ["resource", "idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a high-quality free resource, tool, or starter that fits the zero-cost entry ecosystem.
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      placeholder: e.g. Free Agent Starter Kit
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (GitHub preferred)
+      placeholder: https://github.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here
+      placeholder: Who does it help and how does it stay free?
+    validations:
+      required: true
