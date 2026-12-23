@@ -50,7 +50,7 @@ Everything runs on free GitHub, GitHub Pages, and free Actions. No paid services
 | **Growth Playbook** | [digital_factory/GROWTH_PLAYBOOK.md](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md) |
 | **Live Growth Dashboard** | [GROWTH_STATUS.md](https://github.com/ram133/digital_factory/blob/main/GROWTH_STATUS.md) |
 
-Contact: Signal +1 (671) 685-9138 · crh2509@icloud.com · crh2509@icloud.com
+Contact: Signal +1 (671) 456-6963 · crh2509@icloud.com · crh2509@icloud.com
 
 ---
 
